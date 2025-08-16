@@ -1,0 +1,79 @@
+body{
+    font-family:"outfit","young Serif";
+    background-color:hsl(30, 54%, 90%);
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+.box{
+    background: hsl(330, 100%, 98%);
+    border-radius: 15px;
+    max-width:650px;
+    overflow: hidden;
+    padding: 25px;
+}
+.box img{
+    width: 100%;
+    display: block;
+}
+.tag{
+    padding: 5px;
+    font-size: 1.5rem;
+}
+.description{
+    color: hsl(30, 10%, 34%);
+    padding-bottom: 5px;
+}
+.prep-time{
+    background-color: hsl(331, 84%, 95%);
+    padding:25px;
+    margin:29px 0px;
+    border-radius: 10px;
+}
+.prep-time h3{
+    color:hsl(332, 71%, 30%)
+}
+.prep-time ul {
+    padding-left: 20px;
+    margin: 0;
+}
+.prep-time li{
+    margin-bottom:10px;
+}
+h2{
+    margin-top: 30px;
+    margin-bottom: 15px;
+    color: hsl(14, 45%, 36%);
+    font-weight: 600;
+}
+.ingredients ul{
+    padding-left:25px;
+}
+.ingredients ul li{
+    margin-bottom:10px;
+}
+.instruction ol{
+    padding-left: 25px;
+}
+.instruction ol li{
+    margin-bottom: 10px;    
+}
+.instruction ol li strong{
+    color:hsl(14, 45%, 36%);
+}
+.nutrition{
+    margin-top: 20px;
+}
+.nutrition table{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+td{
+    padding: 10px;
+    border-bottom:1px solid hsl(30, 18%, 87%);
+}
+td.amount{
+    color:hsl(14, 45%, 36%);
+    font-weight: bold;
+}
